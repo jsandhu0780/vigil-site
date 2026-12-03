@@ -10,7 +10,7 @@
 <main>
   <p class="kicker">Vigil: Live Earth</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective November 17, 2026</p>
+  <p class="meta">Effective December 2, 2026</p>
 
   <p class="lead">Vigil has no accounts, no ads, no analytics and no tracking. We don't run servers that collect anything about you. This page explains the little data the app does handle, and where it goes.</p>
 
@@ -25,15 +25,17 @@
 
   <h2>Your location</h2>
   <p>Vigil asks for your location only while you use the app, to show what's overhead in Sky, satellite passes, and how far events are from you. You can say no; the app still works and uses a default location instead.</p>
-  <p>To answer some questions, Vigil sends a pair of coordinates (not your name, device ID or any account) to these public services, one request at a time:</p>
+  <p>To answer some questions, Vigil sends coordinates or a search (not your name, device ID or any account) to these services, one request at a time:</p>
   <ul>
-    <li><strong>BigDataCloud</strong>, to turn coordinates into a place name. <a href="https://www.bigdatacloud.com/privacy">Their privacy policy</a>.</li>
-    <li><strong>Open-Meteo</strong>, for climate history and elevation. <a href="https://open-meteo.com/en/terms">Their terms and privacy</a>.</li>
+    <li><strong>Apple's geocoder</strong>, to turn coordinates into a place name. It gets your location when Vigil shows the name of your town, and any point you press and hold on the globe. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+    <li><strong>NASA POWER</strong>, for the climate of a point you press and hold, rounded to about 1 km.</li>
+    <li><strong>Terrain Tiles on Amazon Web Services</strong>, for the height of that point. The request names the map square that contains it, not the exact point.</li>
   </ul>
-  <p>When you search for a city, the search text is sent to Open-Meteo's geocoding service. We don't receive or keep any of these requests.</p>
+  <p>Town search uses a list built into the app. If a town isn't in the list, the text you typed is sent to Apple's geocoder. We don't receive or keep any of these requests.</p>
+  <p><strong>If you still have version 1.0:</strong> that version uses BigDataCloud for the names of points you press and hold, and Open-Meteo for climate, elevation and city search. Version 1.0.1 and later don't contact either.</p>
 
   <h2>Public data the app downloads</h2>
-  <p>Vigil downloads public information such as earthquakes (USGS), hazards (GDACS, NASA EONET), wildfires and imagery (NASA), satellite orbits (CelesTrak), flights (OpenSky), maps (OpenFreeMap, EOX), country facts (Wikipedia), and still images from public road, weather and volcano cameras run by government agencies. Like any website, these services can see your device's IP address when the app requests data from them. Vigil sends them no personal information.</p>
+  <p>Vigil downloads public information such as earthquakes (USGS), hazards (GDACS, NASA EONET), imagery (NASA, EOX), satellite orbits (CelesTrak), maps (OpenFreeMap), terrain (Amazon Web Services), country facts (Wikipedia), flags (flagcdn), map files and code (GitHub, unpkg), and still images or live video from public road, weather and volcano cameras run by government agencies. Version 1.0 also downloads flights (OpenSky) and undersea cable routes (TeleGeography). Like any website, these services can see your device's IP address, and map services can see which area you're looking at. Vigil sends them no name, account or device ID.</p>
 
   <h2>Children</h2>
   <p>Vigil doesn't knowingly collect personal information from anyone, including children under 13.</p>
